@@ -1,0 +1,65 @@
+{
+ "filename": "nye-table-6-styles.mp4",
+ "music": "Musik/nye_party.mp3",
+ "music_volume": 0.5,
+ "question": [
+  "Which New Year's Eve",
+  "table is yours?"
+ ],
+ "question_until": 2.6,
+ "cta": "Comment 1 – 6",
+ "cta2": "Save this for your NYE party",
+ "cta_secs": 2.2,
+ "items": [
+  {
+   "clip": "Videos/1_dopamine.mp4",
+   "name": "Dopamine Party",
+   "dur": 4.5
+  },
+  {
+   "img": "2_silver.png",
+   "name": "Silver Sparkle",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "img": "3_darkred.png",
+   "name": "Dark Red Romance",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "img": "4_beige.png",
+   "name": "Soft Beige",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "img": "5_chocolate.png",
+   "name": "Chocolate Lounge",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "img": "6_golden.png",
+   "name": "Golden Glam",
+   "dur": 4.0,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ]
+}

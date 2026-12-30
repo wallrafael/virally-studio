@@ -1,0 +1,261 @@
+{
+ "filename": "same-room-3-budgets.mp4",
+ "music": "Musik/B_nordic_glow_lang.mp3",
+ "music_volume": 0.25,
+ "images": {
+  "0": "0_vorher.png",
+  "500": "1_budget500.png",
+  "2000": "2_budget2000.png",
+  "10k": "3_budget10000_v2.png"
+ },
+ "segments": [
+  {
+   "kind": "hook",
+   "img": "10k",
+   "dur": 1.8,
+   "zoom": [
+    1.14,
+    1.0
+   ]
+  },
+  {
+   "kind": "before",
+   "img": "0",
+   "dur": 2.2,
+   "zoom": [
+    1.0,
+    1.02
+   ],
+   "xf": false
+  },
+  {
+   "kind": "budget",
+   "img": "500",
+   "dur": 6.8,
+   "zoom": [
+    1.02,
+    1.045
+   ],
+   "small": "Budget 1",
+   "big": "€500",
+   "tags": [
+    {
+     "name": "Sofa bed",
+     "price": "€200",
+     "pin": [
+      0.2,
+      0.5
+     ],
+     "card": [
+      0.22,
+      0.37
+     ]
+    },
+    {
+     "name": "Coffee table",
+     "price": "€40",
+     "pin": [
+      0.45,
+      0.555
+     ],
+     "card": [
+      0.77,
+      0.57
+     ]
+    },
+    {
+     "name": "Shelf",
+     "price": "€50",
+     "pin": [
+      0.55,
+      0.455
+     ],
+     "card": [
+      0.79,
+      0.37
+     ]
+    },
+    {
+     "name": "Jute rug",
+     "price": "€60",
+     "pin": [
+      0.42,
+      0.665
+     ],
+     "card": [
+      0.25,
+      0.77
+     ]
+    },
+    {
+     "name": "Lamps",
+     "price": "€50",
+     "pin": [
+      0.48,
+      0.19
+     ],
+     "card": [
+      0.8,
+      0.245
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "budget",
+   "img": "2000",
+   "dur": 6.8,
+   "zoom": [
+    1.045,
+    1.07
+   ],
+   "small": "Budget 2",
+   "big": "€2,000",
+   "tags": [
+    {
+     "name": "3-seat sofa",
+     "price": "€499",
+     "pin": [
+      0.18,
+      0.47
+     ],
+     "card": [
+      0.22,
+      0.36
+     ]
+    },
+    {
+     "name": "Lounge chair",
+     "price": "€259",
+     "pin": [
+      0.63,
+      0.44
+     ],
+     "card": [
+      0.78,
+      0.35
+     ]
+    },
+    {
+     "name": "Coffee table",
+     "price": "€122",
+     "pin": [
+      0.47,
+      0.535
+     ],
+     "card": [
+      0.76,
+      0.56
+     ]
+    },
+    {
+     "name": "Wool rug",
+     "price": "€148",
+     "pin": [
+      0.64,
+      0.66
+     ],
+     "card": [
+      0.3,
+      0.77
+     ]
+    },
+    {
+     "name": "Rattan pendant",
+     "price": "€44",
+     "pin": [
+      0.47,
+      0.17
+     ],
+     "card": [
+      0.79,
+      0.245
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "budget",
+   "img": "10k",
+   "dur": 7.2,
+   "zoom": [
+    1.07,
+    1.095
+   ],
+   "small": "Budget 3",
+   "big": "€10,000",
+   "tags": [
+    {
+     "name": "Bouclé corner sofa",
+     "price": "€4,500",
+     "pin": [
+      0.22,
+      0.51
+     ],
+     "card": [
+      0.26,
+      0.39
+     ]
+    },
+    {
+     "name": "Walnut sideboard",
+     "price": "€1,800",
+     "pin": [
+      0.92,
+      0.59
+     ],
+     "card": [
+      0.74,
+      0.47
+     ]
+    },
+    {
+     "name": "Hand-knotted rug",
+     "price": "€1,500",
+     "pin": [
+      0.64,
+      0.66
+     ],
+     "card": [
+      0.7,
+      0.77
+     ]
+    },
+    {
+     "name": "Travertine table",
+     "price": "€900",
+     "pin": [
+      0.51,
+      0.545
+     ],
+     "card": [
+      0.27,
+      0.66
+     ]
+    },
+    {
+     "name": "Lighting",
+     "price": "€600",
+     "pin": [
+      0.47,
+      0.215
+     ],
+     "card": [
+      0.8,
+      0.245
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "img": "10k",
+   "dur": 3.4,
+   "zoom": [
+    1.095,
+    1.095
+   ],
+   "xf": false
+  }
+ ]
+}
