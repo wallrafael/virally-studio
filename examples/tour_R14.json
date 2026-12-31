@@ -1,0 +1,90 @@
+{
+ "filename": "R14_desert-planet-house.mp4",
+ "voice": "Ton/stimme_timed.wav",
+ "voice_volume": 1.0,
+ "question": "Would you live here?",
+ "question_de": "Würdest du hier wohnen?",
+ "question_secs": 2.0700000000000003,
+ "items": [
+  {
+   "clip": "Videos/A_aussen.mp4",
+   "text": "Living on a desert planet",
+   "text_de": "Wohnen auf einem Wüstenplaneten",
+   "dur": 2.83
+  },
+  {
+   "clip": "Videos/B_tuer.mp4",
+   "text": "3 m stone walls",
+   "text_de": "3 m dicke Steinwände",
+   "dur": 2.77
+  },
+  {
+   "img": "3_halle.png",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.5,
+    0.5
+   ],
+   "text": "Light only through slits",
+   "text_de": "Licht nur durch Schlitze",
+   "dur": 2.68
+  },
+  {
+   "img": "4_innenhof.png",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "Wind tower = free AC",
+   "text_de": "Windturm = natürliche Kühlung",
+   "dur": 2.54,
+   "shade": 0.6
+  },
+  {
+   "img": "5_wohnen.png",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "Every window frames the dunes",
+   "text_de": "Jedes Fenster rahmt die Dünen",
+   "dur": 2.33
+  },
+  {
+   "img": "6_schlafen.png",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "text": "Two moons at night",
+   "text_de": "Nachts zwei Monde",
+   "dur": 2.64
+  },
+  {
+   "img": "7_bad.png",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "pan": [
+    0.5,
+    0.6
+   ],
+   "text": "Water is the real luxury",
+   "text_de": "Wasser ist der wahre Luxus",
+   "dur": 3.07
+  },
+  {
+   "img": "1b_aussen_weg.png",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "text": "",
+   "dur": 2.0700000000000003
+  }
+ ]
+}
