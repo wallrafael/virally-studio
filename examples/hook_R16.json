@@ -1,0 +1,175 @@
+{
+ "filename": "R16_ravenclaw-room-tour.mp4",
+ "voice": {
+  "file": "Ton/stimme_raw.mp3",
+  "tempo": 1.1,
+  "segments": [
+   [
+    0.24,
+    3.8,
+    0.05
+   ],
+   [
+    4.16,
+    6.4,
+    3.85
+   ],
+   [
+    7.04,
+    10.2,
+    6.05
+   ],
+   [
+    10.8,
+    13.3,
+    8.85
+   ],
+   [
+    13.6,
+    16.35,
+    11.05
+   ],
+   [
+    16.88,
+    19.1,
+    13.6
+   ]
+  ]
+ },
+ "ambience": [
+  "Ton/sfx_ambience.mp3",
+  -32
+ ],
+ "items": [
+  {
+   "clip": "Videos/treppe.mp4",
+   "dur": 3.2,
+   "text": "To get in, you answer a riddle.",
+   "text_de": "Rein kommst du nur mit einem Rätsel.",
+   "style": "big"
+  },
+  {
+   "img": "3_schlafsaal.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "4_galerie.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "5_balkon.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "2_gemeinschaftsraum.png",
+   "dur": 2.2,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "text": "Ravenclaw common room",
+   "text_de": "Der Gemeinschaftsraum"
+  },
+  {
+   "img": "3_schlafsaal.png",
+   "dur": 2.8,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "Sleeping under the stars",
+   "text_de": "Schlafen unter Sternen"
+  },
+  {
+   "img": "4_galerie.png",
+   "dur": 2.2,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "pan": [
+    0.5,
+    0.6
+   ],
+   "text": "A telescope for every clear night",
+   "text_de": "Ein Teleskop für jede klare Nacht"
+  },
+  {
+   "img": "5_balkon.png",
+   "dur": 2.5,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "text": "The best view in the castle",
+   "text_de": "Der beste Blick im ganzen Schloss"
+  },
+  {
+   "clip": "Videos/treppe.mp4",
+   "dur": 2.2,
+   "text": "Could you answer the riddle?",
+   "text_de": "Würdest du das Rätsel lösen?",
+   "style": "big",
+   "clip_start": 3.8
+  }
+ ],
+ "sfx": [
+  [
+   "Ton/sfx_whoosh.mp3",
+   0.0,
+   -20
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.2,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.4,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.6,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.8,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   6.0,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   8.8,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   11.0,
+   -27
+  ],
+  [
+   "Ton/sfx_whoosh.mp3",
+   13.5,
+   -24
+  ]
+ ]
+}

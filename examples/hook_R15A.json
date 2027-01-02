@@ -80,7 +80,7 @@
    "clip": "Videos/halle.mp4",
    "dur": 2.4,
    "text": "Which house are you?",
-   "text_de": "Welches Haus bist du?",
+   "text_de": "In welches Haus gehörst du?",
    "style": "big"
   },
   {
@@ -127,7 +127,7 @@
     1.15
    ],
    "text": "Wait for yours…",
-   "text_de": "Warte auf deins …",
+   "text_de": "Dein Haus kommt gleich …",
    "style": "big"
   },
   {
