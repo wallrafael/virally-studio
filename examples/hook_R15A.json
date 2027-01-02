@@ -1,0 +1,243 @@
+{
+ "filename": "R15A_hogwarts-which-house.mp4",
+ "progress": {
+  "labels": [
+   "RAVENCLAW",
+   "HUFFLEPUFF",
+   "SLYTHERIN",
+   "GRYFFINDOR"
+  ],
+  "colors": [
+   [
+    35,
+    70,
+    160
+   ],
+   [
+    205,
+    150,
+    25
+   ],
+   [
+    25,
+    115,
+    65
+   ],
+   [
+    170,
+    30,
+    35
+   ]
+  ]
+ },
+ "voice": {
+  "file": "Ton/stimme_raw.mp3",
+  "tempo": 1.15,
+  "segments": [
+   [
+    0.2,
+    2.75,
+    0.05
+   ],
+   [
+    3.55,
+    4.65,
+    3.3
+   ],
+   [
+    5.55,
+    8.75,
+    4.6
+   ],
+   [
+    9.5,
+    12.4,
+    7.5
+   ],
+   [
+    13.2,
+    16.0,
+    10.2
+   ],
+   [
+    16.75,
+    19.3,
+    12.8
+   ],
+   [
+    20.2,
+    21.85,
+    15.3
+   ]
+  ]
+ },
+ "ambience": [
+  "Ton/sfx_ambience.mp3",
+  -32
+ ],
+ "items": [
+  {
+   "clip": "Videos/halle.mp4",
+   "dur": 2.4,
+   "text": "Which house are you?",
+   "text_de": "Welches Haus bist du?",
+   "style": "big"
+  },
+  {
+   "img": "3_ravenclaw.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "progress": 0
+  },
+  {
+   "img": "4_hufflepuff.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "progress": 1
+  },
+  {
+   "img": "5_slytherin.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "progress": 2
+  },
+  {
+   "img": "6_gryffindor.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "progress": 3
+  },
+  {
+   "img": "1_aussen.png",
+   "dur": 1.3,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "text": "Wait for yours…",
+   "text_de": "Warte auf deins …",
+   "style": "big"
+  },
+  {
+   "img": "3_ravenclaw.png",
+   "dur": 2.9,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "text": "Ravenclaw · under the stars",
+   "text_de": "Ravenclaw · unter den Sternen",
+   "progress": 0
+  },
+  {
+   "img": "4_hufflepuff.png",
+   "dur": 2.7,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "Hufflepuff · behind the barrels",
+   "text_de": "Hufflepuff · hinter den Fässern",
+   "progress": 1
+  },
+  {
+   "img": "5_slytherin.png",
+   "dur": 2.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "text": "Slytherin · under the lake",
+   "text_de": "Slytherin · unter dem See",
+   "progress": 2
+  },
+  {
+   "img": "6_gryffindor.png",
+   "dur": 2.5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "Gryffindor · high in the tower",
+   "text_de": "Gryffindor · hoch im Turm",
+   "progress": 3
+  },
+  {
+   "clip": "Videos/halle.mp4",
+   "clip_start": 2.4,
+   "dur": 2.2,
+   "text": "Which house are you?",
+   "text_de": "Schreib dein Haus in die Kommentare",
+   "style": "big"
+  }
+ ],
+ "sfx": [
+  [
+   "Ton/sfx_whoosh.mp3",
+   0.0,
+   -20
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   2.4,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   2.6,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   2.8,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.0,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.2,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   4.5,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   7.4,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   10.1,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   12.7,
+   -27
+  ],
+  [
+   "Ton/sfx_whoosh.mp3",
+   15.2,
+   -24
+  ]
+ ]
+}

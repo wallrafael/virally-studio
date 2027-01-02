@@ -1,0 +1,223 @@
+{
+ "filename": "R15B_hogwarts-house-tour.mp4",
+ "voice": {
+  "file": "Ton/stimme_raw.mp3",
+  "tempo": 1.15,
+  "segments": [
+   [
+    23.05,
+    25.02,
+    0.05
+   ],
+   [
+    25.9,
+    26.95,
+    2.0
+   ],
+   [
+    27.75,
+    30.4,
+    3.1
+   ],
+   [
+    30.85,
+    33.85,
+    5.7
+   ],
+   [
+    34.05,
+    36.75,
+    8.5
+   ],
+   [
+    37.0,
+    38.75,
+    11.0
+   ],
+   [
+    39.45,
+    41.5,
+    12.8
+   ],
+   [
+    42.55,
+    43.6,
+    14.8
+   ]
+  ]
+ },
+ "ambience": [
+  "Ton/sfx_ambience.mp3",
+  -32
+ ],
+ "items": [
+  {
+   "clip": "Videos/halle.mp4",
+   "clip_start": 1.0,
+   "dur": 0.3,
+   "text": "Hogwarts as a real home?",
+   "text_de": "Hogwarts als echtes Zuhause?",
+   "style": "big",
+   "size": 84
+  },
+  {
+   "img": "3_ravenclaw.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "4_hufflepuff.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "5_slytherin.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "6_gryffindor.png",
+   "dur": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ]
+  },
+  {
+   "img": "1_aussen.png",
+   "dur": 1.9,
+   "zoom": [
+    1.0,
+    1.18
+   ]
+  },
+  {
+   "clip": "Videos/halle.mp4",
+   "dur": 2.6,
+   "text": "Floating candles. Obviously.",
+   "text_de": "Schwebende Kerzen. Natürlich."
+  },
+  {
+   "img": "3_ravenclaw.png",
+   "dur": 2.8,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "text": "A tower library under the stars",
+   "text_de": "Turm-Bibliothek unter Sternen"
+  },
+  {
+   "img": "4_hufflepuff.png",
+   "dur": 2.5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "A cosy den behind the barrels",
+   "text_de": "Gemütlich hinter den Fässern"
+  },
+  {
+   "img": "5_slytherin.png",
+   "dur": 1.8,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "text": "A lounge beneath the lake",
+   "text_de": "Lounge unter dem See"
+  },
+  {
+   "img": "6_gryffindor.png",
+   "dur": 2.0,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "text": "A fire that never goes out",
+   "text_de": "Ein Feuer, das nie ausgeht"
+  },
+  {
+   "img": "1_aussen.png",
+   "dur": 1.6,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "text": "Would you live here?",
+   "text_de": "Würdest du hier wohnen?",
+   "style": "big"
+  }
+ ],
+ "sfx": [
+  [
+   "Ton/sfx_whoosh.mp3",
+   0.0,
+   -20
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   0.3,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   0.5,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   0.7,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   0.9,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   1.1,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   3.0,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   5.6,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   8.4,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   10.9,
+   -27
+  ],
+  [
+   "Ton/sfx_swish.mp3",
+   12.7,
+   -27
+  ],
+  [
+   "Ton/sfx_whoosh.mp3",
+   14.7,
+   -24
+  ]
+ ]
+}
